@@ -1,0 +1,79 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Othmangba",
+  "slug": "othmangba",
+  "repo": "professor-ori-othmangba",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 36,
+  "active_days": 21,
+  "first_seen": "2026-03-06T07:58:29.775000+00:00",
+  "last_seen": "2026-06-05T18:06:37.940000+00:00",
+  "top_channels": [
+    {
+      "channel": "👀othmangba-log",
+      "messages": 11
+    },
+    {
+      "channel": "general",
+      "messages": 11
+    },
+    {
+      "channel": "✡️⛩️samsenchal-log",
+      "messages": 3
+    },
+    {
+      "channel": "💼omar-log",
+      "messages": 3
+    },
+    {
+      "channel": "✨pitch-jam✨",
+      "messages": 3
+    },
+    {
+      "channel": "💰funding",
+      "messages": 2
+    },
+    {
+      "channel": "🗺️patcon-log",
+      "messages": 1
+    },
+    {
+      "channel": "benjaminisaac-log",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "patcon",
+      "count": 7
+    },
+    {
+      "handle": "Benjamin Isaac",
+      "count": 6
+    },
+    {
+      "handle": "Defender",
+      "count": 4
+    },
+    {
+      "handle": "sasenchal",
+      "count": 3
+    },
+    {
+      "handle": "Shadow_Rebbe",
+      "count": 1
+    },
+    {
+      "handle": "Metasyn",
+      "count": 1
+    },
+    {
+      "handle": "ExTenebrisLucet",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/othmangba?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.532472+00:00"
+}
